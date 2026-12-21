@@ -5,7 +5,8 @@ Play against bots, or host a private match and play online with friends.
 
 ## Download and play (Windows)
 
-1. **Download the game:** go to the **[Releases page](../../releases/latest)** and click **`Spatterfall-Windows.zip`** under *Assets* (about 98 MB).
+1. **Download the game:** click **[⬇ Download Spatterfall-Windows.zip](https://github.com/Calskius/spatterfall/raw/main/Spatterfall-Windows.zip)** (about 98 MB).
+   Or click `Spatterfall-Windows.zip` in the file list above, then the **Download raw file** button (the ⬇ icon on the right).
 2. **Unzip it:** open your Downloads folder, right-click `Spatterfall-Windows.zip` and choose **Extract All…**, then click **Extract**.
    (Don't run the game from inside the zip, it won't work.)
 3. **Start the game:** open the new `Spatterfall` folder and double-click **`Play Spatterfall.bat`**.
