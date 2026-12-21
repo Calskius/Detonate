@@ -1,0 +1,12 @@
+Spatterfall - sound credits
+
+Real recordings used in the game. The footsteps (CC-BY 3.0) must be credited; the rest need no credit but are credited anyway, with thanks.
+The assault rifle shot is made by the game's own sound script (tools/make_gun_sounds.py).
+
+- Snake's Authentic Gun Sounds and Snake's SECOND Authentic Gun Sounds, by SnakeF8 (f8studios.itch.io)
+  Used for: sniper shot, reloads, sniper bolt, dry fire, scope click.
+- The Free Firearm Sound Library, by Ben Jaszczak, Brian Nelson, Kevin Heras and Matthew Nanney (Still North Media), CC0
+  (opengameart.org/content/the-free-firearm-sound-library). Available as alternative shots.
+- Fantozzi's Footsteps (Grass/Sand & Stone), CC0 (opengameart.org/node/21492). Earlier footsteps, kept as an alternative.
+- Footsteps (boots on concrete) from "Footsteps on different surfaces" by congusbongus (opengameart.org/content/footsteps-on-different-surfaces),
+  CC-BY 3.0, derived from "footstep-concrete.wav" by swuing (freesound.org/people/swuing/sounds/38873/). Used for: footsteps.
