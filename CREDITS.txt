@@ -10,3 +10,6 @@ The assault rifle shot is made by the game's own sound script (tools/make_gun_so
 - Fantozzi's Footsteps (Grass/Sand & Stone), CC0 (opengameart.org/node/21492). Earlier footsteps, kept as an alternative.
 - Footsteps (boots on concrete) from "Footsteps on different surfaces" by congusbongus (opengameart.org/content/footsteps-on-different-surfaces),
   CC-BY 3.0, derived from "footstep-concrete.wav" by swuing (freesound.org/people/swuing/sounds/38873/). Used for: footsteps.
+
+Fonts
+- Barlow and Barlow Condensed by The Barlow Project Authors, SIL Open Font License 1.1 (assets/fonts/OFL-Barlow.txt)
