@@ -9,9 +9,9 @@ Play Plant & Defuse, Team Deathmatch or Free-for-all against bots, or host a pri
    Or click `Detonate-Windows.zip` in the file list above, then the **Download raw file** button (the ⬇ icon on the right).
 2. **Unzip it:** open your Downloads folder, right-click `Detonate-Windows.zip` and choose **Extract All…**, then click **Extract**.
    (Don't run the game from inside the zip, it won't work.)
-3. **Start the game:** open the new `Detonate` folder and double-click **`Play Detonate.bat`**.
+3. **Start the game:** open the new folder, then **Detonate Game**, and double-click **`Play Detonate.bat`**.
 
-That's it. Keep all the files in the `Detonate` folder together.
+That's it. Keep `Play Detonate.bat` and the `Game Files` folder together.
 
 ### If Windows stops it
 - **"Windows protected your PC"**: click **More info**, then **Run anyway**. (The game isn't signed with a paid certificate, so Windows asks the first time.)
@@ -37,7 +37,8 @@ The carrier's Bomb blinks red on their belt. When you're out, you watch a teamma
 | Crouch / walk | Ctrl / Shift |
 | Fire / scope | Left mouse / right mouse |
 | Reload | R |
-| Assault rifle / sniper / Bomb | 1 / 2 / 4 |
+| Assault rifle / pistol / Bomb | 1 / 2 / 4 |
+| Sniper | Mouse wheel |
 | Switch weapon | Mouse wheel, or Q to swap |
 | Plant / defuse (hold) | E (or left mouse with the Bomb out) |
 | Drop the Bomb | G |
@@ -45,4 +46,4 @@ The carrier's Bomb blinks red on their belt. When you're out, you watch a teamma
 | Menu | Esc |
 
 ## Credits
-Sound and font credits are in `CREDITS.txt` (inside the game folder, and in this repository).
+Sound and font credits are in `CREDITS.txt` (inside `Game Files/game`, and in this repository).
