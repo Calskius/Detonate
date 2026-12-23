@@ -1,17 +1,19 @@
 # Detonate
 
 A fast, competitive first-person shooter. Three hits and you're out (one to the head).
-Play Plant & Defuse, Team Deathmatch or Free-for-all against bots, or host a private match and play online with friends.
+Play Bomb Defusal, Team Deathmatch or Free-for-all against bots, or host a private match and play online with friends.
 
 ## Download and play (Windows)
 
-1. **Download the game:** click **[⬇ Download Detonate-Windows.zip](https://github.com/Calskius/Detonate/raw/main/Detonate-Windows.zip)** (about 100 MB).
-   Or click `Detonate-Windows.zip` in the file list above, then the **Download raw file** button (the ⬇ icon on the right).
-2. **Unzip it:** open your Downloads folder, right-click `Detonate-Windows.zip` and choose **Extract All…**, then click **Extract**.
+1. **Download the game:** click **[⬇ Download Detonate](https://github.com/Calskius/Detonate/archive/refs/heads/main.zip)** (about 190 MB).
+   Or click the green **Code** button above, then **Download ZIP**.
+2. **Unzip it:** open your Downloads folder, right-click `Detonate-main.zip` and choose **Extract All…**, then click **Extract**.
    (Don't run the game from inside the zip, it won't work.)
-3. **Start the game:** open the new folder, then **Detonate Game**, and double-click **`Play Detonate.bat`**.
+3. **Start the game:** open the new folder, keep going until you see the bomb icon, and double-click **`Detonate`** (`Detonate.exe`).
 
-That's it. Keep `Play Detonate.bat` and the `Game Files` folder together.
+The first time it starts, it puts a Detonate shortcut on your desktop. Keep all the files in the folder together.
+
+**Updating from an older version?** Download it again and use the new folder. Everyone in an online match needs the same version.
 
 ### If Windows stops it
 - **"Windows protected your PC"**: click **More info**, then **Run anyway**. (The game isn't signed with a paid certificate, so Windows asks the first time.)
@@ -24,7 +26,7 @@ That's it. Keep `Play Detonate.bat` and the `Game Files` folder together.
 
 If friends can't connect, the host's router may need port **24620 (UDP)** forwarded to their PC.
 
-## Plant & Defuse
+## Bomb Defusal
 Attackers carry the Bomb to site A or B and plant it; defenders stop them or defuse it.
 Take the Bomb out with **4** and hold **left mouse** (or **E**) on a site to plant. Press **G** to drop it for a teammate.
 The carrier's Bomb blinks red on their belt. When you're out, you watch a teammate in first person (click to switch).
@@ -46,4 +48,4 @@ The carrier's Bomb blinks red on their belt. When you're out, you watch a teamma
 | Menu | Esc |
 
 ## Credits
-Sound and font credits are in `CREDITS.txt` (inside `Game Files/game`, and in this repository).
+Sound and font credits are in `CREDITS.txt`.

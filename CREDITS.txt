@@ -1,7 +1,10 @@
 Detonate - sound credits
 
-Real recordings used in the game. The footsteps (CC-BY 3.0) must be credited; the rest need no credit but are credited anyway, with thanks.
-The assault rifle shot is made by the game's own sound script (tools/make_gun_sounds.py).
+Real recordings used in the game. The footsteps (CC-BY 3.0) and the assault rifle shot (CC-BY 4.0) must be credited; the rest need no credit but are credited anyway, with thanks.
+- Assault rifle shot (suppressed): "Silenced Rifle Carabine Shot" by Sabacky, CC-BY 4.0 (creativecommons.org/licenses/by/4.0,
+  freesound.org/people/Sabacky/sounds/769636), shortened, with a low thump and an AR bolt from Snake's Authentic Gun Sounds
+  added. Built by tools/rifle_sound_options.py (option 8). Its body then lowered and filled out (tools/deeper_rifle.py, option 3).
+- Pistol shot (suppressed): the same recording by Sabacky, CC-BY 4.0, with its metallic ringing taken out (tools/pistol_from_rifle.py, option 1).
 
 - Snake's Authentic Gun Sounds and Snake's SECOND Authentic Gun Sounds, by SnakeF8 (f8studios.itch.io)
   Used for: sniper shot, reloads, sniper bolt, dry fire, scope click.
@@ -20,7 +23,11 @@ SIL Open Font License 1.1.
 Bomb sounds (all CC0, credited with thanks)
 - Bomb explosion: "Explosion" by tgerginov (freesound.org/s/665092), layered with "Explosion" by AyaDrevis (freesound.org/s/649191)
   and "explosion.wav" by opensystem (freesound.org/s/333692), plus a synthesized low thump.
-- Planting / defusing: the bag going down from "Plant_C4_01" by scholzi982 (freesound.org/s/566192); the key beeps,
-  armed / defused signals and the bomb timer are made by the game's own script (tools/make_bomb_audio.py).
-- Announcer ("Bomb planted", "Bomb defused"): made with the Piper text-to-speech engine and its "arctic" voice (speaker rms,
-  CMU ARCTIC database, free for any use, commercial included), processed to sound like a radio.
+- Planting / defusing: the bag from "202 More Sound Effects" by OwlishMedia (opengameart.org/content/202-more-sound-effects) and the
+  key presses from "Keyboard Soundpack 1" by unicaegames (opengameart.org/content/keyboard-soundpack-1-typing-and-single-keystrokes),
+  both CC0. The soft beeps and armed / defused signals under them are made by the game's own script (tools/make_bomb_keypad.py), and the
+  bomb timer by tools/make_bomb_audio.py.
+- Announcer ("Bomb planted", "Bomb defused", "Terrorists win", "Bomb Squad win"): a computer-generated voice made with Qwen3-TTS
+  (1.7B VoiceDesign, by the Qwen team at Alibaba Cloud), Apache License 2.0, processed to sound like a radio (tools/make_announcer.py).
+- Menu sounds (pointing at and pressing buttons and settings): from "87 Clickety Clips" by OwlishMedia
+  (opengameart.org/content/87-clickety-clips), CC0 1.0 (public domain), trimmed and softened.

@@ -1,0 +1,13 @@
+DETONATE
+
+To play: double-click "Detonate" (the bomb icon) in this folder.
+The first time it starts, it puts a Detonate shortcut on your desktop. Use that from then on.
+
+Unzip the download first (right-click it > Extract All): the game does not run from inside the zip.
+Keep all the files together in this folder. If you move the folder, start Detonate.exe once from
+its new place and the desktop shortcut is put right.
+
+If Windows says "Windows protected your PC", click "More info", then "Run anyway".
+If Windows Firewall asks about network access, click "Allow" so you can play online with friends.
+
+Settings and keybinds are saved automatically.
